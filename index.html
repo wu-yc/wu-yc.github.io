@@ -202,6 +202,8 @@
   /* About */
   .about p { font-size: 1.05rem; line-height: 1.6; }
   .about a { white-space: nowrap; }
+  /* keep the text clear of the Stanford mark in the top right corner */
+  .about { padding-right: 5.75rem; }
   /* Stanford and Fudan marks as a single-colour watermark: Stanford top right, Fudan bottom left */
   #about { position: relative; overflow: hidden; isolation: isolate; }
   #about > * { position: relative; z-index: 1; }
@@ -314,6 +316,7 @@
     .hero .stain { top: 0.9rem; right: 0.9rem; width: 70px; }
     #about::before { width: 10rem; bottom: -3rem; left: -2.8rem; }
     #about::after { height: 9.5rem; top: -2rem; right: -0.5rem; }
+    .about { padding-right: 4.75rem; }
     .lede { padding-top: 2rem; }
     .glyph { width: 24px; height: 24px; }
     .cr-foot { flex-direction: column; align-items: flex-start; }
